@@ -2,7 +2,15 @@
 
 Hi Broken String Team,
 
-This is my submission for the Bioinformatician coding test. I've put together a nextflow pipeline, performing: Filter -> Intersect -> Normalising -> Combining, and a separate notebook to perform the required analysis.
+This is my submission for the Bioinformatician coding test. I've put together a nextflow pipeline, performing: 
+
+Filter -> Intersect -> Normalising -> Combining
+
+Python files exist in ./bin for Filtering and Normalising. Intersecting is performed by bedtools.
+
+A Dockerfile is provided to build the base image including a fixed Python stack and bedtools
+
+analysis.ipynb is provided to perform the relevant downstream analysis
 
 ## Questions
 1.	Which of the samples are likely to be controls or treated?
